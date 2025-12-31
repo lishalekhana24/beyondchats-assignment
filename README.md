@@ -1,0 +1,1 @@
+Full project ready. Run backend, scraper, updater, and frontend as instructed.
